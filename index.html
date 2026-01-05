@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina da Lanterna</title>
+    <style>
+        body { margin: 0; background: #020617; color: white; font-family: sans-serif; }
+        .hero { height: 100vh; background: linear-gradient(rgba(0,0,0,0.6), #020617), url('https://images.unsplash.com/photo-1492144534655-ad79c964c9d7?w=1200'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        h1 { font-size: 3rem; color: #00d4ff; text-transform: uppercase; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; margin-top: -100px; }
+        .card { background: #111; border-radius: 20px; border: 1px solid #8a2be2; overflow: hidden; }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-body { padding: 20px; }
+        .zap { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <p style="color: #8a2be2; letter-spacing: 5px;">ARAQUARI • SC</p>
+        <h1>OFICINA DA LANTERNA</h1>
+    </div>
+    <div class="grid">
+        <div class="card"><img src="https://images.unsplash.com/photo-1517524008410-b4a1655da79d?w=600"><div class="card-body"><h3>FUNILARIA</h3><p>Reparos metálicos premium.</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600"><div class="card-body"><h3>PINTURA</h3><p>Acabamento metálico espelhado.</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600"><div class="card-body"><h3>ESTÉTICA</h3><p>Polimento e proteção de luxo.</p></div></div>
+    </div>
+    <a href="https://wa.me/554796126632" class="zap">WHATSAPP AGORA</a>
+</body>
+</html>
